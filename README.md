@@ -1,2 +1,44 @@
 # create-natural-repos.sh
 create-natural-repos.sh
+PROJECTS=(
+  web3-wallet-connector
+  nft-marketplace-v2
+  defi-yield-aggregator
+  ethereum-signing-tool
+  solana-trading-bot
+  cross-chain-bridge-ui
+  starknet-cairo-contracts
+  polygon-staking-dashboard
+  evm-toolkit
+  wallet-connect-v2-demo
+  layer2-scaling-solutions
+  zero-knowledge-proof-demo
+  uniswap-v4-hooks
+  aave-flashloan-bot
+  curve-liquidity-provider
+  chainlink-price-oracle
+  ens-domain-manager
+  ipfs-pinning-service
+  substrate-node-template
+  cosmos-sdk-module
+  near-rust-contracts
+  aptos-move-examples
+  sui-wallet-adapter
+  ton-funс-payment-bot
+  react-web3-template
+  nextjs-ethers-starter
+  hardhat-foundry-kit
+  anchor-solana-program
+  moralis-backend-server
+  thegraph-subgraph-kit
+  alchemy-nft-api-demo
+  infura-web3-provider
+  wagmi-rainbowkit-boilerplate
+  viem-chainlist-updater
+  blockchain-explorer-lite
+  merkle-airdrop-contract
+  multisig-gnosis-safe
+  token-vesting-dashboard
+  dao-voting-platform
+  snapshot-js-integration
+)
